@@ -1,0 +1,111 @@
+Microsoft Windows [Version 10.0.22631.3880]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Users\venig\OneDrive\Documents\porgram java 2-1>javac project1.java
+
+C:\Users\venig\OneDrive\Documents\porgram java 2-1>java project1
+1
+12
+123
+1234
+12345
+
+C:\Users\venig\OneDrive\Documents\porgram java 2-1>javac pro2.java
+
+C:\Users\venig\OneDrive\Documents\porgram java 2-1>java project2
+1
+23
+456
+78910
+1112131415
+
+C:\Users\venig\OneDrive\Documents\porgram java 2-1>javac pro3.java
+
+C:\Users\venig\OneDrive\Documents\porgram java 2-1>java project3
+*****
+****
+***
+**
+*
+
+C:\Users\venig\OneDrive\Documents\porgram java 2-1>javac pro4.java
+
+C:\Users\venig\OneDrive\Documents\porgram java 2-1>java project4
+no of rows:
+5
+A
+A B
+A B C
+A B C D
+A B C D E
+
+C:\Users\venig\OneDrive\Documents\porgram java 2-1>javac pro5.java
+
+C:\Users\venig\OneDrive\Documents\porgram java 2-1>java project5
+no of rows:
+5
+1
+1 2
+1 2 3
+1 2 3 4
+1 2 3 4 5
+1 2 3 4 5
+1 2 3 4
+1 2 3
+1 2
+1
+
+C:\Users\venig\OneDrive\Documents\porgram java 2-1>javac question1.java
+
+C:\Users\venig\OneDrive\Documents\porgram java 2-1>javac ques1.java
+error: file not found: ques1.java
+Usage: javac <options> <source files>
+use --help for a list of possible options
+
+C:\Users\venig\OneDrive\Documents\porgram java 2-1>java ques1
+first number:
+12
+second number:
+111
+Enter operatotion:
++
+12.0 + 111.0 = 123.0
+
+C:\Users\venig\OneDrive\Documents\porgram java 2-1>javac qyestion2.java
+
+C:\Users\venig\OneDrive\Documents\porgram java 2-1>java ques2
+Enter a number:
+222
+222 is a palindromic number.
+
+C:\Users\venig\OneDrive\Documents\porgram java 2-1>java ques2
+Enter a number:
+6583
+6583 is not a palindromic number.
+
+C:\Users\venig\OneDrive\Documents\porgram java 2-1>javac question3.java
+
+C:\Users\venig\OneDrive\Documents\porgram java 2-1>java ques3
+Enter the value of n:
+32
+Prime numbers between 1 and 32 are:
+2 3 5 7 11 13 17 19 23 29 31
+C:\Users\venig\OneDrive\Documents\porgram java 2-1>java ques3
+Enter the value of n:
+100
+Prime numbers between 1 and 100 are:
+2 3 5 7 11 13 17 19 23 29 31 37 41 43 47 53 59 61 67 71 73 79 83 89 97
+C:\Users\venig\OneDrive\Documents\porgram java 2-1>javac question4.java
+
+C:\Users\venig\OneDrive\Documents\porgram java 2-1>java ques4
+Enter the coefficient a:
+12
+Enter the coefficient b:
+113
+Enter the coefficient c:
+76
+The roots are real and different.
+Root 1: -0.7290030574647363
+Root 2: -8.68766360920193
+
+C:\Users\venig\OneDrive\Documents\porgram java 2-1>
